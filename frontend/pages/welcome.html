@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome | eLearning Platform</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/welcome-auth.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <div id="header"></div>
+  <main>
+    <!-- Hero Section with Auth Forms -->
+    <section class="hero">
+      <div class="container">
+        <div class="auth-container">
+          <!-- Tab Navigation -->
+          <div class="auth-tabs">
+            <button class="tab-btn active" data-tab="login">Log In</button>
+            <button class="tab-btn" data-tab="signup">Sign Up</button>
+          </div>
+
+          <!-- Login Form -->
+          <div class="auth-form-container" id="login-form-container">
+            <div class="form-card">
+              <h2>Welcome Back</h2>
+              <p>Log in to continue your learning journey</p>
+
+              <form id="login-form">
+                <div class="form-group">
+                  <label for="login-email">Email Address</label>
+                  <input type="email" id="login-email" name="email" required placeholder="Enter your email">
+                </div>
+                <div class="form-group">
+                  <label for="login-password">Password</label>
+                  <input type="password" id="login-password" name="password" required placeholder="Enter your password">
+                </div>
+
+                <button type="submit" id="login-btn">Log In</button>
+                <div class="loader" id="login-loader"></div>
+                <div class="error-message" id="login-error-msg"></div>
+              </form>
+            </div>
+          </div>
+
+          <!-- Signup Form -->
+          <div class="auth-form-container hidden" id="signup-form-container">
+            <div class="form-card">
+              <h2>Create Your Account</h2>
+              <p>Join thousands of learners worldwide</p>
+
+              <form id="signup-form">
+                <div class="form-group">
+                  <label for="signup-username">Username</label>
+                  <input type="text" id="signup-username" name="username" required placeholder="Enter your username">
+                  <small class="error" id="usernameError"></small>
+                </div>
+                <div class="form-group">
+                  <label for="signup-email">Email Address</label>
+                  <input type="email" id="signup-email" name="email" required placeholder="Enter your email">
+                  <small class="error" id="emailError"></small>
+                </div>
+                <div class="form-group">
+                  <label for="signup-password">Password</label>
+                  <input type="password" id="signup-password" name="password" required placeholder="Create a password">
+                  <small class="error" id="passwordError"></small>
+                </div>
+                <div class="form-group">
+                  <label for="signup-confirm-password">Confirm Password</label>
+                  <input type="password" id="signup-confirm-password" name="confirmPassword" required placeholder="Confirm your password">
+                  <small class="error" id="confirmPasswordError"></small>
+                </div>
+                <div class="form-group">
+                  <label for="role">I am a:</label>
+                  <select id="role" name="role" required>
+                    <option value="">Select your role</option>
+                    <option value="student">Student</option>
+                    <option value="instructor">Instructor</option>
+                  </select>
+                </div>
+
+                <button type="submit" id="signup-btn">Create Account</button>
+                <div class="loader" id="signup-loader"></div>
+                <div class="error-message" id="signup-error-msg"></div>
+                <div class="success-message" id="signup-success-msg"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+      <div class="container features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <!-- Interactive Courses SVG Icon -->
+            <svg width="48" height="48" fill="none" viewBox="0 0 48 48"><rect x="8" y="12" width="32" height="24" rx="4" fill="#FF9900"/><rect x="12" y="16" width="24" height="16" rx="2" fill="#fff"/><path d="M20 24h8" stroke="#232f3e" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Interactive Courses</h3>
+          <p>Engage with hands-on learning, quizzes, and real projects guided by expert instructors.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <!-- Personalized Dashboard SVG Icon -->
+            <svg width="48" height="48" fill="none" viewBox="0 0 48 48"><rect x="10" y="14" width="28" height="20" rx="3" fill="#232f3e"/><rect x="14" y="18" width="20" height="12" rx="2" fill="#ff9900"/><circle cx="24" cy="24" r="2" fill="#fff"/></svg>
+          </div>
+          <h3>Personalized Dashboard</h3>
+          <p>Track your progress, deadlines, and achievements all in one place—customized for you.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <!-- Global Community SVG Icon -->
+            <svg width="48" height="48" fill="none" viewBox="0 0 48 48"><circle cx="24" cy="24" r="14" fill="#ff9900"/><circle cx="24" cy="20" r="4" fill="#fff"/><ellipse cx="24" cy="30" rx="7" ry="3" fill="#fff"/><circle cx="11" cy="37" r="3" fill="#232f3e"/><circle cx="37" cy="37" r="3" fill="#232f3e"/></svg>
+          </div>
+          <h3>Global Community</h3>
+          <p>Join learners and teachers worldwide—ask questions and grow together in forums and chats.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="footer"></div>
+  <script type="module" src="../assets/js/header.js"></script>
+  <script type="module" src="../assets/js/welcome-auth.js"></script>
+</body>
+</html>
